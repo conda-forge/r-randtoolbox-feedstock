@@ -3,7 +3,7 @@
 
 package:
   name: r-randtoolbox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab6eb953feb928e205a1d21dd577bef2b71d2108a61c4ce5e3879d7b53fed61f
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
